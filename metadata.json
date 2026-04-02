@@ -1,0 +1,5 @@
+{
+  "name": "Absensi SMK Prima Unggul",
+  "description": "Aplikasi Absensi Siswa dan Karyawan SMK Prima Unggul dengan integrasi Supabase.",
+  "requestFramePermissions": []
+}
